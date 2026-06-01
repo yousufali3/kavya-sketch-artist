@@ -1,13 +1,12 @@
 import { motion } from 'motion/react';
 import { Sparkles, Clock, Award, Star, ArrowUpRight } from 'lucide-react';
+import { artistPortrait } from '../assets/images';
 
 interface AboutProps {
   onStoryToggle: () => void;
 }
 
 export default function About({ onStoryToggle }: AboutProps) {
-  const artistImage = "/src/assets/images/ChatGPT Image Jun 1, 2026, 07_20_47 AM.png";
-
   const cards = [
     {
       icon: Sparkles,
@@ -49,7 +48,7 @@ export default function About({ onStoryToggle }: AboutProps) {
             <div className="relative bg-white p-4 shadow-xl rounded z-10 border border-brand-accent/20">
               <div className="aspect-[3/4] relative overflow-hidden rounded bg-neutral-100">
                 <img
-                  src={artistImage}
+                  src={artistPortrait}
                   alt="Kavya at work in her studio"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover grayscale opacity-[0.93] hover:scale-105 hover:grayscale-0 transition-all duration-[1200ms]"

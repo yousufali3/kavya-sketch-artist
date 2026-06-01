@@ -1,6 +1,7 @@
 import React, { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Mail, Phone, MapPin, Send, X, CheckSquare, UploadCloud, FileImage } from 'lucide-react';
+import { handSketchingHero } from '../assets/images';
 
 interface ContactFormProps {
   isOpen: boolean;
@@ -11,14 +12,12 @@ interface ContactFormProps {
 
 // CTA component at the bottom of the page
 export function ContactCTA({ onContactClick }: { onContactClick: () => void }) {
-  const ctaBg = "/src/assets/images/hand_sketching_hero_1780275706684.png";
-
   return (
     <section id="contact-cta" className="relative py-28 bg-neutral-950 text-white overflow-hidden text-center flex flex-col justify-center items-center">
       {/* Background sketch layer opacity */}
       <div className="absolute inset-0 z-0 opacity-15">
         <img
-          src={ctaBg}
+          src={handSketchingHero}
           alt="Hands sketching graphite details"
           referrerPolicy="no-referrer"
           className="w-full h-full object-cover grayscale"

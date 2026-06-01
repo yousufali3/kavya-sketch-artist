@@ -2,6 +2,14 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Heart, Search, X, Maximize2, ArrowRight } from 'lucide-react';
 import { Artwork } from '../types';
+import {
+  etherealGaze,
+  coupleSketch,
+  eyeWindowSoul,
+  metamorphosisSketch,
+  wolfSketch,
+  architectureSketch,
+} from '../assets/images';
 
 export default function Gallery() {
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
@@ -37,7 +45,7 @@ export default function Gallery() {
       medium: 'Graphite on Paper',
       dimensions: '16x20"',
       category: 'portraits',
-      image: '/src/assets/images/ethereal_gaze_1780275736906.png',
+      image: etherealGaze,
       likes: 124,
       featured: true
     },
@@ -47,7 +55,7 @@ export default function Gallery() {
       medium: 'Charcoal on Paper',
       dimensions: '18x24"',
       category: 'portraits',
-      image: '/src/assets/images/couple_sketch_1780275825059.png',
+      image: coupleSketch,
       likes: 98,
       featured: true
     },
@@ -57,7 +65,7 @@ export default function Gallery() {
       medium: 'Graphite & Charcoal',
       dimensions: '12x12"',
       category: 'portraits',
-      image: '/src/assets/images/eye_window_soul_1780275752386.png',
+      image: eyeWindowSoul,
       likes: 187,
       featured: true
     },
@@ -67,7 +75,7 @@ export default function Gallery() {
       medium: 'Pencil on Paper',
       dimensions: '14x18"',
       category: 'wildlife',
-      image: '/src/assets/images/metamorphosis_sketch_1780275773330.png',
+      image: metamorphosisSketch,
       likes: 142,
       featured: true
     },
@@ -78,7 +86,7 @@ export default function Gallery() {
       medium: 'Graphite on Heavy Grain Textures',
       dimensions: '16x20"',
       category: 'wildlife',
-      image: '/src/assets/images/wolf_sketch_1780275794808.png',
+      image: wolfSketch,
       likes: 215,
       featured: false
     },
@@ -88,7 +96,7 @@ export default function Gallery() {
       medium: 'Fine Line Ink & Marker Wash',
       dimensions: '14x20"',
       category: 'architecture',
-      image: '/src/assets/images/architecture_sketch_1780275809960.png',
+      image: architectureSketch,
       likes: 93,
       featured: false
     },

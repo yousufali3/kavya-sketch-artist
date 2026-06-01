@@ -1,5 +1,6 @@
 import { motion } from 'motion/react';
 import { ArrowRight, ChevronDown } from 'lucide-react';
+import { handSketchingHero } from '../assets/images';
 
 interface HeroProps {
   onCommissionClick: () => void;
@@ -7,9 +8,6 @@ interface HeroProps {
 }
 
 export default function Hero({ onCommissionClick, onViewPortfolioClick }: HeroProps) {
-  // We reference the generated hero image
-  const heroImage = "/src/assets/images/hand_sketching_hero_1780275706684.png";
-
   const containerVariants = {
     hidden: {},
     visible: {
@@ -123,7 +121,7 @@ export default function Hero({ onCommissionClick, onViewPortfolioClick }: HeroPr
             className="relative w-full aspect-video sm:aspect-square max-w-[500px] bg-brand-card shadow-2xl overflow-hidden rounded-md border-8 border-white group"
           >
             <img
-              src={heroImage}
+              src={handSketchingHero}
               alt="Kavya sketching fine charcoal art"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover grayscale opacity-90 group-hover:scale-105 group-hover:grayscale-0 transition-all duration-[2000ms]"

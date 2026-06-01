@@ -1,6 +1,14 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Instagram, Eye, Heart, X } from 'lucide-react';
+import {
+  etherealGaze,
+  metamorphosisSketch,
+  wolfSketch,
+  handSketchingHero,
+  coupleSketch,
+  architectureSketch,
+} from '../assets/images';
 
 export default function InstagramGrid() {
   const [lightboxImg, setLightboxImg] = useState<string | null>(null);
@@ -9,37 +17,37 @@ export default function InstagramGrid() {
   const instagramImages = [
     {
       id: 'ig-1',
-      src: '/src/assets/images/ethereal_gaze_1780275736906.png',
+      src: etherealGaze,
       caption: 'Refining the shadows of Ethereal Gaze in active session.',
       likes: '4.2k'
     },
     {
       id: 'ig-2',
-      src: '/src/assets/images/metamorphosis_sketch_1780275773330.png',
+      src: metamorphosisSketch,
       caption: 'The intersection of graphite lines and surreal nature.',
       likes: '2.8k'
     },
     {
       id: 'ig-3',
-      src: '/src/assets/images/wolf_sketch_1780275794808.png',
+      src: wolfSketch,
       caption: 'Framing up the wild wolf model test on custom board.',
       likes: '5.1k'
     },
     {
       id: 'ig-4',
-      src: '/src/assets/images/hand_sketching_hero_1780275706684.png',
+      src: handSketchingHero,
       caption: 'Fresh charcoal smudges, fingers black, drawing deep details.',
       likes: '3.6k'
     },
     {
       id: 'ig-5',
-      src: '/src/assets/images/couple_sketch_1780275825059.png',
+      src: coupleSketch,
       caption: 'A custom anniversary commission centering real warm emotions.',
       likes: '6.2k'
     },
     {
       id: 'ig-6',
-      src: '/src/assets/images/architecture_sketch_1780275809960.png',
+      src: architectureSketch,
       caption: 'Perspective lines and gray wash layouts of heritage alleys.',
       likes: '1.9k'
     }
