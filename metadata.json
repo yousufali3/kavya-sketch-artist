@@ -1,0 +1,6 @@
+{
+  "name": "Kavya Sketch Artist",
+  "description": "An elegant, bespoke portfolio website for Kavya, a professional pencil and charcoal sketch artist, featuring interactive gallery view, commission calculator, collector testimonials, and motion animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

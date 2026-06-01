@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-cream: #fbfbf9;
+  --color-brand-accent: #c5a880;
+  --color-brand-accent-hover: #b09168;
+  --color-brand-charcoal: #121212;
+  --color-brand-card: #FAF8F5;
+  --color-brand-dark-card: #181818;
+}
+
+/* Custom fade scroll effects or cursor styles */
+.serif-header {
+  font-family: var(--font-serif);
+}
+
+.sans-body {
+  font-family: var(--font-sans);
+}
+
+.mono-details {
+  font-family: var(--font-mono);
+}
+
+/* Base resets or custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #fbfbf9;
+}
+::-webkit-scrollbar-thumb {
+  background: #c5a880;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b09168;
+}
+
+html {
+  scroll-behavior: smooth;
+}
